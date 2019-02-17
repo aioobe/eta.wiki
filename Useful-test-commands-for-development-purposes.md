@@ -1,3 +1,11 @@
+## Simple 5 second counter
+
+    ./eta 5 "echo \$((\$(date +%s)-$(date +%s)))"
+
+## For testing `--start initial`
+
+    ./eta --start initial $(($(date +%s)+5)) "date +%s"
+
 ## For testing `--down`
 
     ./eta --down 0 "echo \"5 + $(date +%s) - \$(date +%s)\" | bc"
