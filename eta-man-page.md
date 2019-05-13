@@ -85,7 +85,9 @@ will let the command keep running, and read the progress continuously line by li
 
 - ` -h, --help`
 
-  Prints a help message and exits.## EXAMPLES
+  Prints a help message and exits.
+
+## EXAMPLES
 ### Copying files
 If you're copying a directory to a remote host using something like
 
